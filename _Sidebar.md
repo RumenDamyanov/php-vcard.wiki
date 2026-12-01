@@ -1,11 +1,20 @@
-[Home](Home)
+## 👤 php-vcard
 
-[API Reference](API-Reference)
-[Advanced Usage](Advanced-Usage)
-[Basic Usage](Basic-Usage)
-[Contributing](Contributing)
-[Framework Integration](Framework-Integration)
-[Installation](Installation)
-[Quick Examples](Quick-Examples)
-[Testing Guide](Testing-Guide)
-[VCard Specification](VCard-Specification)
+### 🚀 Getting started
+
+- 🏠 [Home](Home)
+- 📦 [Installation](Installation)
+- 🧩 [Basic Usage](Basic-Usage)
+- ⚡ [Quick Examples](Quick-Examples)
+
+### ✨ Use it
+
+- 🔧 [Advanced Usage](Advanced-Usage)
+- 🔌 [Frameworks](Framework-Integration)
+- 📘 [vCard Specification](VCard-Specification)
+- 📚 [API Reference](API-Reference)
+
+### 🛠️ Project
+
+- 🧪 [Testing](Testing-Guide)
+- 🤝 [Contributing](Contributing)

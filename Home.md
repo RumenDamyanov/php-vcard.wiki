@@ -1,6 +1,6 @@
-# php-vcard Wiki
+# 👤 php-vcard
 
-Welcome to the php-vcard documentation! This package provides a simple, framework-agnostic way to generate vCard files compatible with all major contact managers.
+Generate a vCard 3.0 file from PHP 8.3 or newer. Each contact field stores one value: a second call replaces the first.
 
 ## Quick Start
 
@@ -15,23 +15,22 @@ $vcard->addName('Jon', 'Snow')
 echo $vcard->toString();
 ```
 
-## Documentation Sections
+## 📚 Documentation
 
-### Getting Started
-- [Installation](Installation) - How to install via Composer
-- [Basic Usage](Basic-Usage) - Simple examples to get you started
-- [Quick Examples](Quick-Examples) - Copy-paste examples for common use cases
+### 🚀 Getting started
+- 📦 **[Installation](Installation)** — Composer and PHP 8.3
+- 🧩 **[Basic Usage](Basic-Usage)** — Name, email, and phone
+- ⚡ **[Quick Examples](Quick-Examples)** — Short snippets
 
-### Advanced Topics
-- [Advanced Usage](Advanced-Usage) - All available fields and methods
-- [Framework Integration](Framework-Integration) - Laravel, Symfony, and other frameworks
-- [vCard Specification](VCard-Specification) - Understanding the vCard format
+### ✨ Use it
+- 🔧 **[Advanced Usage](Advanced-Usage)** — The rest of the fields
+- 🔌 **[Frameworks](Framework-Integration)** — Laravel and Symfony responses
+- 📘 **[vCard Specification](VCard-Specification)** — What the file contains
+- 📚 **[API Reference](API-Reference)** — Method signatures
 
-### Development
-
-- [Contributing](Contributing) - How to contribute to the project
-- [Testing Guide](Testing-Guide) - Running tests and maintaining quality
-- [API Reference](API-Reference) - Complete method documentation
+### 🛠️ Project
+- 🧪 **[Testing](Testing-Guide)** — Pest, PHPStan, and PHPCS
+- 🤝 **[Contributing](Contributing)** — How to send a change
 
 ## Key Features
 
