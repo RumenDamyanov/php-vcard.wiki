@@ -18,20 +18,17 @@ $vcard = new VCard();
 
 ## Name Methods
 
-### `addName(string $first, string $last, string $middle = '', string $prefix = '', string $suffix = '')`
+### `addName(string $firstName, string $lastName)`
 
-Sets the contact's name. This is typically the first method called.
+Sets the `N` and `FN` fields. Middle names, prefixes, and suffixes are not separate parameters. Put extra name text in the two strings, or store it with `addCustom()`.
 
 **Parameters:**
-- `$first` (string, required) - First name
-- `$last` (string, required) - Last name
-- `$middle` (string, optional) - Middle name or initial
-- `$prefix` (string, optional) - Name prefix (Mr., Dr., etc.)
-- `$suffix` (string, optional) - Name suffix (Jr., Sr., III, etc.)
+- `$firstName` (string, required) - Given name
+- `$lastName` (string, required) - Family name
 
 **Example:**
 ```php
-$vcard->addName('John', 'Doe', 'Michael', 'Dr.', 'Jr.');
+$vcard->addName('John', 'Doe');
 ```
 
 **Returns:** `VCard` instance for method chaining
@@ -40,60 +37,35 @@ $vcard->addName('John', 'Doe', 'Michael', 'Dr.', 'Jr.');
 
 ## Contact Methods
 
-### `addEmail(string $email, string $type = 'INTERNET')`
+### `addEmail(string $email)`
 
-Adds an email address to the contact.
-
-**Parameters:**
-- `$email` (string, required) - Email address
-- `$type` (string, optional) - Email type. Valid values:
-  - `'INTERNET'` (default) - Standard internet email
-  - `'HOME'` - Personal email
-  - `'WORK'` - Work email
+Adds one email address. The method does not take a type argument, and a second call replaces the first address.
 
 **Example:**
 ```php
-$vcard->addEmail('john@example.com', 'WORK');
-$vcard->addEmail('john.personal@gmail.com', 'HOME');
+$vcard->addEmail('john@example.com');
 ```
 
 **Returns:** `VCard` instance for method chaining
 
-### `addPhone(string $number, string $type = 'VOICE')`
+### `addPhone(string $phone)`
 
-Adds a phone number to the contact.
-
-**Parameters:**
-- `$number` (string, required) - Phone number (any format)
-- `$type` (string, optional) - Phone type. Valid values:
-  - `'VOICE'` (default) - Standard voice line
-  - `'HOME'` - Home phone
-  - `'WORK'` - Work phone
-  - `'CELL'` - Mobile/cell phone
-  - `'FAX'` - Fax number
+Adds one phone number. The method does not take a type argument, and a second call replaces the first number.
 
 **Example:**
 ```php
-$vcard->addPhone('+1-555-123-4567', 'WORK');
-$vcard->addPhone('555.987.6543', 'CELL');
+$vcard->addPhone('+1-555-123-4567');
 ```
 
 **Returns:** `VCard` instance for method chaining
 
-### `addUrl(string $url, string $type = 'WORK')`
+### `addUrl(string $url)`
 
-Adds a website URL to the contact.
-
-**Parameters:**
-- `$url` (string, required) - Website URL (include http/https)
-- `$type` (string, optional) - URL type. Valid values:
-  - `'WORK'` (default) - Business website
-  - `'HOME'` - Personal website
+Adds one website URL. A control character in the URL is rejected. A second call replaces the first URL.
 
 **Example:**
 ```php
-$vcard->addUrl('https://company.com', 'WORK');
-$vcard->addUrl('https://johnpersonal.com', 'HOME');
+$vcard->addUrl('https://company.com');
 ```
 
 **Returns:** `VCard` instance for method chaining
@@ -137,24 +109,13 @@ $vcard->addTitle('Marketing Director');
 
 ## Address Methods
 
-### `addAddress(string $street, string $city, string $region, string $postal, string $country, string $type = 'HOME')`
+### `addAddress(string $street, string $city, string $state, string $zip, string $country)`
 
-Adds a physical address to the contact.
-
-**Parameters:**
-- `$street` (string, required) - Street address (number and street name)
-- `$city` (string, required) - City name
-- `$region` (string, required) - State, province, or region
-- `$postal` (string, required) - ZIP code or postal code
-- `$country` (string, required) - Country name
-- `$type` (string, optional) - Address type. Valid values:
-  - `'HOME'` (default) - Home address
-  - `'WORK'` - Work address
+Adds one postal address. There is no address-type argument, and a second call replaces the first address.
 
 **Example:**
 ```php
-$vcard->addAddress('123 Main St', 'San Francisco', 'CA', '94105', 'USA', 'WORK');
-$vcard->addAddress('456 Oak Ave', 'Portland', 'OR', '97201', 'USA', 'HOME');
+$vcard->addAddress('123 Main St', 'San Francisco', 'CA', '94105', 'USA');
 ```
 
 **Returns:** `VCard` instance for method chaining
@@ -260,9 +221,9 @@ $vcard->saveToFile('/path/to/contact.vcf');
 $vcard->saveToFile('storage/vcards/john-doe.vcf');
 ```
 
-**Returns:** `bool` - `true` on success, `false` on failure
+**Returns:** `void`
 
-**Throws:** May throw exceptions if file cannot be written
+**Throws:** `InvalidArgumentException` when the filename is empty or contains a NUL byte, and `RuntimeException` when the file cannot be written.
 
 ---
 

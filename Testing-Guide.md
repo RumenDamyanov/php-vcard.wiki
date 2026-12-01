@@ -19,7 +19,7 @@ composer install
 composer test
 
 # Run tests with coverage
-composer test:coverage
+composer coverage
 
 # Run tests with verbose output
 ./vendor/bin/pest --verbose
@@ -32,13 +32,13 @@ composer test:coverage
 
 ```bash
 # Run PHPStan analysis
-composer analyse
+composer analyze
 
 # Run PHP CS Fixer (check only)
-composer format:check
+composer style
 
 # Run PHP CS Fixer (fix issues)
-composer format
+composer fix
 ```
 
 ## Test Coverage
@@ -49,7 +49,7 @@ The package maintains **100% test coverage** across all methods and scenarios.
 
 ```bash
 # Generate HTML coverage report
-composer test:coverage
+composer coverage
 
 # Open coverage report
 open coverage/index.html
@@ -361,10 +361,10 @@ function createMockContact(): array
 
 The package includes GitHub Actions for automated testing:
 
-- Tests run on PHP 8.3 and 8.4
+- Tests run on PHP 8.3, 8.4, and 8.5
 - Code coverage reported to Codecov
 - Static analysis with PHPStan
-- Code formatting checks with PHP-CS-Fixer
+- Code style checks with PHPCS
 
 See `.github/workflows/tests.yml` for the complete CI configuration.
 

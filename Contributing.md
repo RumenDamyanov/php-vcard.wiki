@@ -29,7 +29,7 @@ composer install
 
 ```bash
 composer test
-composer analyse
+composer analyze
 ```
 
 ## Development Workflow
@@ -50,9 +50,9 @@ git checkout -b feature/your-feature-name
 
 ```bash
 composer test
-composer test:coverage
-composer analyse
-composer format:check
+composer coverage
+composer analyze
+composer style
 ```
 
 5. **Commit your changes:**
@@ -79,14 +79,14 @@ git push origin feature/your-feature-name
 
 ### Code Style
 
-We use **PHP-CS-Fixer** with a custom configuration:
+We use **PHPCS** with PSR-12:
 
 ```bash
 # Check code style
-composer format:check
+composer style
 
 # Fix code style
-composer format
+composer fix
 ```
 
 ### Documentation
@@ -185,8 +185,8 @@ it('can add multiple phone numbers with different types', function () {
 ### Before Submitting
 
 - [ ] All tests pass (`composer test`)
-- [ ] Code analysis passes (`composer analyse`)
-- [ ] Code style is correct (`composer format:check`)
+- [ ] Code analysis passes (`composer analyze`)
+- [ ] Code style is correct (`composer style`)
 - [ ] 100% test coverage maintained
 - [ ] Documentation updated
 - [ ] CHANGELOG.md updated (for features/fixes)
@@ -288,9 +288,9 @@ Format:
 
 ### Resources
 
-- [API Reference](API-Reference.md) - Complete method documentation
-- [Testing Guide](Testing-Guide.md) - How to write and run tests
-- [vCard Specification](VCard-Specification.md) - Understanding the format
+- [API Reference](API-Reference) - Complete method documentation
+- [Testing Guide](Testing-Guide) - How to write and run tests
+- [vCard Specification](VCard-Specification) - Understanding the format
 
 ### Contact
 

@@ -18,20 +18,20 @@ echo $vcard->toString();
 ## Documentation Sections
 
 ### Getting Started
-- [Installation](Installation.md) - How to install via Composer
-- [Basic Usage](Basic-Usage.md) - Simple examples to get you started
-- [Quick Examples](Quick-Examples.md) - Copy-paste examples for common use cases
+- [Installation](Installation) - How to install via Composer
+- [Basic Usage](Basic-Usage) - Simple examples to get you started
+- [Quick Examples](Quick-Examples) - Copy-paste examples for common use cases
 
 ### Advanced Topics
-- [Advanced Usage](Advanced-Usage.md) - All available fields and methods
-- [Framework Integration](Framework-Integration.md) - Laravel, Symfony, and other frameworks
-- [vCard Specification](VCard-Specification.md) - Understanding the vCard format
+- [Advanced Usage](Advanced-Usage) - All available fields and methods
+- [Framework Integration](Framework-Integration) - Laravel, Symfony, and other frameworks
+- [vCard Specification](VCard-Specification) - Understanding the vCard format
 
 ### Development
 
-- [Contributing](Contributing.md) - How to contribute to the project
-- [Testing Guide](Testing-Guide.md) - Running tests and maintaining quality
-- [API Reference](API-Reference.md) - Complete method documentation
+- [Contributing](Contributing) - How to contribute to the project
+- [Testing Guide](Testing-Guide) - Running tests and maintaining quality
+- [API Reference](API-Reference) - Complete method documentation
 
 ## Key Features
 
